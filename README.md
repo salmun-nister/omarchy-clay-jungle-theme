@@ -1,4 +1,10 @@
-<h1 align="center">Clay Jungle</h1>
+<div align="center">
+
+# Clay Jungle
+
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/clay-jungle)
+
+</div>
 
 A playful, dark Omarchy theme inspired by stop-motion claymation and tropical rainforest wildlife. Built on matte charcoal with vibrant clay syntax colors, a 7-color rainbow active window border, and 12 original 4K wallpapers.
 
