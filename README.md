@@ -52,22 +52,22 @@ To return to a previously installed theme, run `omarchy theme set <theme-name>`.
 
 ![Contact sheet of all 12 Clay Jungle wallpapers, labeled by filename (not a desktop screenshot)](screenshots/wallpapers.jpg)
 
-*Labeled contact sheet of the 12 delivered wallpapers (11 jungle scenes plus 1 holiday bonus); not a desktop screenshot. Every image in `backgrounds/` is a 3840 × 2160 (16:9) 4K sRGB JPEG.*
+*Labeled contact sheet of the 12 delivered wallpapers (11 jungle scenes plus 1 holiday bonus); not a desktop screenshot. Every image in `backgrounds/` is a 3840 × 2160 (16:9) 4K sRGB WebP.*
 
 | # | Wallpaper | Scene |
 |---|---|---|
-| 01 | [Sloth Hangout](backgrounds/01-sloth-hangout.jpg) | A grinning three-toed clay sloth hanging from a mossy branch against soft forest bokeh and a distant misty waterfall |
-| 02 | [Toucan Lookout](backgrounds/02-toucan-lookout.jpg) | A matte-black clay keel-billed toucan with layered tangerine, sunburst, and lime beak and chunky cobalt toes perched on a mossy twig |
-| 03 | [Raindrop Frog](backgrounds/03-raindrop-frog.jpg) | A plump matte-green clay tree frog with ruby eyes and bright tangerine toes inspecting a single hanging raindrop at the tip of a wet monstera leaf |
-| 04 | [Howler Chorus](backgrounds/04-howler-chorus.jpg) | A joyful family of four sculpted brown clay howler monkeys on a thick mossy branch beneath a hazy distant volcano |
-| 05 | [Jaguar Siesta](backgrounds/05-jaguar-siesta.jpg) | A chunky golden-ochre clay jaguar cub with hand-pressed dark spots sprawled lazily along a sunlit canopy branch |
-| 06 | [Cloud Quetzal](backgrounds/06-cloud-quetzal.jpg) | A fluffy emerald-and-crimson clay quetzal with long twin sculpted tail ribbons perched in misty cloud-forest bokeh |
-| 07 | [Coati Curiosity](backgrounds/07-coati-curiosity.jpg) | A ringed-tail clay coati standing on a mossy fallen log, stretching its snout up toward a hanging orange-and-yellow heliconia bloom |
-| 08 | [Tapir Wonder](backgrounds/08-tapir-wonder.jpg) | A chubby striped clay baby tapir standing ankle-deep in a quiet jungle stream, gazing in wonder at a hovering blue morpho butterfly |
-| 09 | [Macaw Snuggle](backgrounds/09-macaw-snuggle.jpg) | Two chunky clay scarlet macaws huddled cheek-to-cheek on a mossy limb, crimson, yellow, and cobalt feathers glowing against dark canopy shadows |
-| 10 | [Iguana Bask](backgrounds/10-iguana-bask.jpg) | A tactile scaly clay green iguana basking on a moss-tufted river boulder overlooking calm dark-teal lagoon water |
-| 11 | [Firefly Kinkajou](backgrounds/11-firefly-kinkajou.jpg) | A golden-brown clay kinkajou peeking out of a mossy tree hollow to watch three glowing clay fireflies drift across a twilight jungle |
-| 12 | [Sloth Christmas](backgrounds/12-sloth-christmas.jpg) *(Bonus)* | The grinning clay sloth from *Sloth Hangout* sporting a hand-sculpted clay Santa hat |
+| 01 | [Sloth Hangout](backgrounds/01-sloth-hangout.webp) | A grinning three-toed clay sloth hanging from a mossy branch against soft forest bokeh and a distant misty waterfall |
+| 02 | [Toucan Lookout](backgrounds/02-toucan-lookout.webp) | A matte-black clay keel-billed toucan with layered tangerine, sunburst, and lime beak and chunky cobalt toes perched on a mossy twig |
+| 03 | [Raindrop Frog](backgrounds/03-raindrop-frog.webp) | A plump matte-green clay tree frog with ruby eyes and bright tangerine toes inspecting a single hanging raindrop at the tip of a wet monstera leaf |
+| 04 | [Howler Chorus](backgrounds/04-howler-chorus.webp) | A joyful family of four sculpted brown clay howler monkeys on a thick mossy branch beneath a hazy distant volcano |
+| 05 | [Jaguar Siesta](backgrounds/05-jaguar-siesta.webp) | A chunky golden-ochre clay jaguar cub with hand-pressed dark spots sprawled lazily along a sunlit canopy branch |
+| 06 | [Cloud Quetzal](backgrounds/06-cloud-quetzal.webp) | A fluffy emerald-and-crimson clay quetzal with long twin sculpted tail ribbons perched in misty cloud-forest bokeh |
+| 07 | [Coati Curiosity](backgrounds/07-coati-curiosity.webp) | A ringed-tail clay coati standing on a mossy fallen log, stretching its snout up toward a hanging orange-and-yellow heliconia bloom |
+| 08 | [Tapir Wonder](backgrounds/08-tapir-wonder.webp) | A chubby striped clay baby tapir standing ankle-deep in a quiet jungle stream, gazing in wonder at a hovering blue morpho butterfly |
+| 09 | [Macaw Snuggle](backgrounds/09-macaw-snuggle.webp) | Two chunky clay scarlet macaws huddled cheek-to-cheek on a mossy limb, crimson, yellow, and cobalt feathers glowing against dark canopy shadows |
+| 10 | [Iguana Bask](backgrounds/10-iguana-bask.webp) | A tactile scaly clay green iguana basking on a moss-tufted river boulder overlooking calm dark-teal lagoon water |
+| 11 | [Firefly Kinkajou](backgrounds/11-firefly-kinkajou.webp) | A golden-brown clay kinkajou peeking out of a mossy tree hollow to watch three glowing clay fireflies drift across a twilight jungle |
+| 12 | [Sloth Christmas](backgrounds/12-sloth-christmas.webp) *(Bonus)* | The grinning clay sloth from *Sloth Hangout* sporting a hand-sculpted clay Santa hat |
 
 ## Credits
 
